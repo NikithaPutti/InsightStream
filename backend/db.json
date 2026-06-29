@@ -1,0 +1,41 @@
+{
+  "favorites": [
+    {
+      "source": {
+        "name": "The Hindu"
+      },
+      "title": "CISF bolsters presence as mass flight disruptions spark unrest at Hyderabad airport",
+      "description": "A night-long delay on a Hyderabad-Bengaluru flight ended in a tense deplaning standoff, with passengers refusing to exit the aircraft until CISF personnel intervened",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/cisf-bolsters-presence-as-mass-flight-disruptions-spark-unrest-at-hyderabad-airport/article70354377.ece",
+      "urlToImage": "https://th-i.thgim.com/public/incoming/fj8xhf/article70354370.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202025-12-03%20at%2020.26.37_193bc06b.jpg",
+      "publishedAt": "2025-12-03T15:19:54+00:00",
+      "content": "A night-long delay on a Hyderabad-Bengaluru flight ended in a tense deplaning standoff, with passengers refusing to exit the aircraft until CISF personnel intervened",
+      "id": 1
+    },
+    {
+      "source": {
+        "name": "The Hindu"
+      },
+      "title": "Assam CM ‘stoking conflict’ between communities, says Gaurav Gogoi after report on ST status for six groups",
+      "description": "After a Group of Ministers’ report proposed a three-tier classification of STs to accommodate the demand of six communities for ST status, the Congress leader says the report has failed to convince that the rights of existing ST communities will remain intact. He accuses Chief Minister Himanta Biswa Sarma of doing ‘divide and rule’ politics.",
+      "url": "https://www.thehindu.com/news/national/assam/assam-cm-stoking-conflict-between-communities-says-gaurav-gogoi-after-report-on-st-status-for-six-groups/article70342653.ece",
+      "urlToImage": "https://th-i.thgim.com/public/incoming/c260lk/article70342962.ece/alternates/LANDSCAPE_1200/nd29-AS-TEA-GOGGT0F83626.3.jpg.jpg",
+      "publishedAt": "2025-11-30T17:28:45+00:00",
+      "content": "After a Group of Ministers’ report proposed a three-tier classification of STs to accommodate the demand of six communities for ST status, the Congress leader says the report has failed to convince that the rights of existing ST communities will remain intact. He accuses Chief Minister Himanta Biswa Sarma of doing ‘divide and rule’ politics.",
+      "id": 2
+    },
+    {
+      "source": {
+        "name": "India.com"
+      },
+      "title": "Why Malaysia is restarting the search for MH370 after 12 Years of silence? Here’s why…",
+      "description": "Malaysia has approved a renewed deep-sea search for missing Flight MH370, aiming to explore a refined Indian Ocean zone using advanced technology, offering fresh hope and long-awaited closure to families.",
+      "url": "https://www.india.com/news/world/why-malaysia-is-restarting-the-search-for-mh370-after-12-years-of-silence-heres-why-8212973/",
+      "urlToImage": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop&q=80",
+      "publishedAt": "2025-12-03T13:09:52+00:00",
+      "content": "Malaysia has approved a renewed deep-sea search for missing Flight MH370, aiming to explore a refined Indian Ocean zone using advanced technology, offering fresh hope and long-awaited closure to families.",
+      "id": 3
+    }
+  ],
+  "users": []
+}
